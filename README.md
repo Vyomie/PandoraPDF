@@ -1,6 +1,6 @@
-# Pandora Document System
+# Clarifyed Document System
 
-Pandora is a **smart, interactive document format** that merges **LaTeX mathematics**, **Manim animations**, **images**, and **videos** into a single portable `.pandora` file.
+Clarifyed(.pndr) is a **smart, interactive document format** that merges **LaTeX mathematics**, **Manim animations**, **images**, and **videos** into a single portable `.pandora` file.
 
 It’s designed for **education**, **visual notes**, and **concept illustration** — perfect for math, physics, and engineering topics (e.g., CBSE/JEE materials).
 
